@@ -1,9 +1,9 @@
 ## Preparando as dependências
 O **_Cleaner Pool_** possui meios para que a preparação do ambiente de desenvolvimento seja a mais simples e automatizada possível. Para isso, deve-se instalar algumas dependências, listadas a seguir.
 
-1. *Git:* ferramenta de controle de versão.
-2. *QEMU:* ferramenta livre de virtualização de máquinas virtuais.
-3. *Imagem da VM:* imagem da máquina virtual, já preparada para o desenvolvimento do projeto.
+1. **Git:** ferramenta de controle de versão.
+2. **QEMU:** ferramenta livre de virtualização de máquinas virtuais.
+3. **Imagem da VM:** imagem da máquina virtual, já preparada para o desenvolvimento do projeto.
 
 ### Git
 Para a instalação do Git no sistema Ubuntu utilize a linha de comando:
