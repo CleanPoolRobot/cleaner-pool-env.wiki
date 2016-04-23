@@ -1,14 +1,13 @@
-## *Clean Pool Robot*
-Bem vindo ao projeto *Clean Pool Robot*.
+## Bem vindo ao projeto *Clean Pool Robot*.
 
-## O Projeto
+### O Projeto
 O projeto visa o desenvolvimento de um sistema embarcado que forneça as capacidades necessárias para que o *Clean Pool Robot*. Dentre as funcionalidades a serem disponibilizadas estão: movimentação do robô, leitura do *output* dos sensores, tratamento de obstáculos e correção do percurso.
 
-## Licença
+### Licença
 O projeto está sob a licença GPLv2, descrita no neste documento.
 
-## Contribuidores
+### Contribuidores
 A listagem dos contribuidores do projeto encontra-se aqui.
 
-## Como Contribuir
+### Como Contribuir
 Para entender como contribuir com o projeto e o que é necessário para isso, leia o seguinte documento.
