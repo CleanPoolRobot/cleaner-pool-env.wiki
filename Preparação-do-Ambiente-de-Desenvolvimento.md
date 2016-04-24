@@ -1,34 +1,43 @@
-## Preparando as dependências
-O **_Cleaner Pool_** possui meios para que a preparação do ambiente de desenvolvimento seja a mais simples e automatizada possível. Para isso, deve-se instalar algumas dependências, listadas a seguir.
+## Preparando o Ambiente
+Uma observação importante é que esse roteiro é para sistemas *Debian like*.
 
-1. **Git:** ferramenta de controle de versão.
-2. **QEMU:** ferramenta livre de virtualização de máquinas virtuais.
-3. **Imagem da VM:** imagem da máquina virtual, já preparada para o desenvolvimento do projeto.
-
-### Git
-Para a instalação do Git no sistema Ubuntu utilize a linha de comando:
+Para fazer uso do ambiente de desenvolvimento é necessário clonar o repositório em sua máquina, no diretório de sua preferência. Com o comando:
 ```
-$ sudo apt-get install git
+$ git clone git@github.com:CleanPoolRobot/cleaner-pool.git
 ```
 
-### QEMU
-Para a instalação do QEMU no sistema Ubuntu utilize a linha de comando:
+Assim, você terá o suporte de *scripts* que permitirão facilidade na instalação e execução do ambiente de desenvolvimento.
+
+## Instalando Ambiente de Desenvolvimento
+Dentro do diretório do repositório, executo o comando:
 ```
-$ sudo apt-get install qemu-system
+$ ./scripts/install-env.sh
 ```
 
-### Imagem da VM
-Para fazer o *download* da VM no sistema Ubuntu utilize a linha de comando:
+Assim, uma série de dependências serão instaladas em sua máquina para que se possa executar o ambiente de desenvolvimento. Essas dependências são listadas abaixo:
 ```
-$ wget [endereço onde está localizada a VM]
+   1. Zip
+   2. Unzip
+   3. Raspbian-wheezy
+   4. QEMU
+   5. Kernel-rpi
+```
+
+Caso algum *script* não execute, provavelmente é porque ele não possui permissão de execução em sua máquina. Para resolver, escreva o seguinte comando no terminal:
+```
+$ sudo chmod +x scripts/[nome do script]
 ```
 
 ## Iniciando Ambiente de Desenvolvimento
-Com as dependências instaladas basta seguir os seguintes passos:
-
-1. Clone o repositório: `$ git clone git@github.com:CleanPoolRobot/cleaner-pool.git`.
-2. Coloque a imagem da VM dentro do diretório do repositório.
-3. Execute o comando: `$ ./runme`.
+Ao término da execução do *script* de instalação das dependências poder-se-á iniciar o ambiente de desenvolvimento com o comando:
+```
+$ ./scripts/runme.sh
+```
 
 Pronto!
-Uma nova janela será aberta. Minimize essa janela e aguarde o terminal solicitar o *login* e senha da VM. Ao colocar as informações solicitadas você já estará pronto para iniciar o desenvolvimento.
+Uma nova janela será aberta. Minimize essa janela e aguarde o terminal solicitar o *login* e senha da VM.
+```
+login: pi
+senha: raspberry
+```
+Ao colocar as informações solicitadas você já estará pronto para iniciar o desenvolvimento.
