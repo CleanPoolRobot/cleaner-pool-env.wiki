@@ -44,4 +44,7 @@ Ao colocar as informações solicitadas você já estará pronto para iniciar o 
 
 ## Ferramentas para o Desenvolvimento
 Todas as ferramentas utilizadas para o desenvolvimento já estão instaladas na VM. Não há necessidade de instalar qualquer outra dependência em sua própria máquina. Tudo que é necessário já está contido na VM.
+
+Aproveite!
+
 =)
