@@ -51,7 +51,10 @@ Os passos anteriores foram para a execução do ambiente de desenvolvimento. Ago
 Tendo a VM em sua máquina e ela já em execução, siga os passos:
 
 1. Entrar na pasta nomeada Git, assim: `$ cd Git`.
-2. Executar o comando: `$ git clone https://github.com/CleanPoolRobot/cleaner-pool-src.git`.
+2. Executar o comando: 
+```
+$ git clone https://github.com/CleanPoolRobot/cleaner-pool-src.git
+```
 3. Pronto!
 
 Aproveite!
