@@ -55,7 +55,6 @@ Tendo a VM em sua máquina e ela já em execução, siga os passos:
 ```
 $ git clone https://github.com/CleanPoolRobot/cleaner-pool-src.git
 ```
-3. Pronto!
 
 Aproveite!
 
